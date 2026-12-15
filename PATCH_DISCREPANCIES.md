@@ -58,6 +58,10 @@ seen on, not a version.
 - **1.19.0.0 shipped for ~2 days** before the 1.19.0.1 hotfix replaced
   it. It can't be restored through Steam's beta branches, but its
   depot manifests can still be downloaded directly.
+- **1.19.5.0 shipped a week before 1.20.0.0** (Nov 2026) and was
+  public only that long. The install went straight from 1.19.4.2 to
+  1.20.0.0, so it was missed until the depot history turned it up.
+  It is 1.19's final patch.
 - **1.13.7 was released without announcement.** Its changelog is only
   an ASCII-art image, and its public build is dated Feb 2024, two months
   after the wiki's date.
@@ -74,6 +78,9 @@ seen on, not a version.
 - **Steam has rollback branches named after old versions** (`1.7.7`,
   `1.8.7`). They're not betas, but they're also not public, so the
   corpus takes those builds from the public history instead.
+- **No public 1.14.** 1.14 ran only as an open beta and was folded
+  into 1.15, so the public branch went from 1.13.11 straight to 1.15.0
+  (Nov 5, 2026). The corpus takes no betas for V3.
 
 ## Crusader Kings III
 
@@ -85,3 +92,8 @@ seen on, not a version.
   reports itself as 1.1.3.
 - **1.19.0.6's public build is dated June 4, 2026**, ten days after
   the wiki's date.
+- **1.21.0 shipped twice** (Nov 17 and 18, 2026), with every depot
+  changing both days and both builds reporting 1.21.0. The corpus
+  stores the Nov 18 build.
+- **No public 1.21.0.1 or 1.21.0.2.** The build after 1.21.0 (Nov 19)
+  reports itself as 1.21.0.3.
