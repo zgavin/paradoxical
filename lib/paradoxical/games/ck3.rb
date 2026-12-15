@@ -124,6 +124,12 @@ module Paradoxical::Games::CK3
       "history/titles/k_dvaravati.txt" => nil,
       "history/titles/k_transoxiana.txt" => nil,
     },
+    "1.21.0" => {
+      # The final event (gdp_visit_holding_decision_event.1507) is
+      # missing its closing `}`; every other line's indentation
+      # matches its brace depth.
+      "events/dlc/gdp/gdp_visit_holding_decision_event_2.txt" => APPEND_BRACE,
+    },
   }
 
   SLOW_FILES = [].freeze

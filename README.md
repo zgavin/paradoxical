@@ -32,18 +32,18 @@ against all of them.
 
 | game | supported versions | coverage |
 |---|---|---|
+| **Crusader Kings II** | 3.3.5.1 | ~90% <sup>[1](#note-1)</sup> |
+| **Crusader Kings III** | 1.0.3 – 1.20.1.2 <sup>[2](#note-2)</sup>, 1.21.0, 1.21.0.3, 1.21.1, 1.21.1.1 | 100% |
 | **Europa Universalis IV** | 1.37.5 | 100% |
-| **Stellaris** | 2.4.1 – 4.4.6 <sup>[1](#note-1)</sup>, 4.5.0, 4.5.1, 4.5.2, 4.5.3, 4.5.4 | 100% |
+| **Europa Universalis V** | 1.0.0 – 1.3.11 <sup>[3](#note-3)</sup>, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.4.5, 1.4.6, 1.4.7, 1.4.8, 1.4.9, 1.4.10 | 100% |
+| **Hearts of Iron IV** | 1.8.2 – 1.19.5.0 <sup>[2](#note-2)</sup>, 1.20.0.0, 1.20.1.0, 1.20.2.0 | 100% |
 | **Imperator: Rome** | 2.0.5 | 100% |
-| **Europa Universalis V** | 1.0.0 – 1.3.11 <sup>[2](#note-2)</sup>, 1.4.0, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.4.5, 1.4.6, 1.4.7, 1.4.8, 1.4.9 | 100% |
-| **Hearts of Iron IV** | 1.8.2 – 1.19.4.2 <sup>[1](#note-1)</sup>, 1.20.0.0 | 100% |
-| **Crusader Kings II** | 3.3.5.1 | ~90% <sup>[3](#note-3)</sup> |
-| **Crusader Kings III** | 1.0.3 – 1.19.0.6 <sup>[1](#note-1)</sup>, 1.20.0.2, 1.20.0.3 | 100% |
-| **Victoria 3** | 1.0.6 – 1.12.5 <sup>[1](#note-1)</sup>, 1.13.0, 1.13.1, 1.13.2, 1.13.3, 1.13.4, 1.13.5, 1.13.6, 1.13.7, 1.13.8, 1.13.9, 1.13.10, 1.13.11 | 100% |
+| **Stellaris** | 2.4.1 – 4.5.4 <sup>[2](#note-2)</sup>, 4.6.0, 4.6.1, 4.6.2 | 100% |
+| **Victoria 3** | 1.0.6 – 1.13.11 <sup>[2](#note-2)</sup>, 1.15.0, 1.15.1, 1.15.2, 1.15.3 | 100% |
 
-1. <a id="note-1"></a> Within the range, only the final patch of each minor version is tested: the build a returning player would land on. Beta patches aren't tested. The range starts at the first build that ships `launcher-settings.json`, which is how the game's version is detected.
-2. <a id="note-2"></a> Every build in the range is tested, including open-beta patches.
-3. <a id="note-3"></a> EOL since Sep 2021. Parser-only; the ~10% of files that fail use older pre-Jomini script conventions, not yet triaged. CK2's legacy launcher format means mod selection is also unsupported; only direct parse / round-trip works.
+1. <a id="note-1"></a> EOL since Sep 2021. Parser-only; the ~10% of files that fail use older pre-Jomini script conventions, not yet triaged. CK2's legacy launcher format means mod selection is also unsupported; only direct parse / round-trip works.
+2. <a id="note-2"></a> Within the range, only the final patch of each minor version is tested: the build a returning player would land on. Beta patches aren't tested. The range starts at the first build that ships `launcher-settings.json`, which is how the game's version is detected.
+3. <a id="note-3"></a> Every build in the range is tested, including open-beta patches.
 
 Paradox's version numbering has its quirks (skipped numbers, unlisted
 hotfixes, reused checksums). [PATCH_DISCREPANCIES.md](PATCH_DISCREPANCIES.md)
